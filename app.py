@@ -238,5 +238,6 @@ if __name__ == '__main__':
     print("  npm start")
     print("Then visit http://localhost:3000")
     print("")
-    print("The legacy HTML interface has been removed. Use the React UI instead.")
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    print("Server running on http://localhost:5000")
+    
+    app.run(debug=False, host='localhost', port=5000)

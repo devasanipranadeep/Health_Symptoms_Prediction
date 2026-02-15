@@ -1,0 +1,20 @@
+{
+  "name": "health_symptoms_prediction",
+  "version": "1.0.0",
+  "description": "The Health Symptom Prediction System is a machine learning-powered application that analyzes user-reported symptoms to predict potential diseases and assess health risk levels. The system combines a React frontend with a Flask backend to provide an intuitive interface for health assessment.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devasanipranadeep/Health_Symptoms_Prediction.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devasanipranadeep/Health_Symptoms_Prediction/issues"
+  },
+  "homepage": "https://github.com/devasanipranadeep/Health_Symptoms_Prediction#readme"
+}
